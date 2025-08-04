@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Comparison</title>
+    <link rel="stylesheet" href="/Css/style.css">
+</head>
+<body>
+
+    <h1>Countdown Timer</h1>
+    <div id="timer">10</div>
+    <script src="/JS/script.js"></script>
+    <script>
+    //Q33- Create a Countdown Timer
+    let countdown = 10;
+    const timerElement = document.getElementById('timer');
+    const intervalId = setInterval(() => {
+        timerElement.textContent = countdown;
+        if (countdown === 0) {
+        clearInterval(intervalId);
+        timerElement.textContent = "Time's up!";
+        }
+        countdown--;
+    }, 1000);
+    </script>
+</body>
+</html>
